@@ -1,6 +1,6 @@
 name: astrbot_plugin_arknights_recruit
 display_name: 明日方舟公招计算
-desc: 计算《明日方舟》公开招募词条组合可能出现的干员与保底星级，支持"高姿/高资、回费、防御、支援器械"等常用简写。
+desc: 根据公招词条计算可能出现的干员与保底星级，支持"高姿/高资、快活"等常用简写或误拼。
 version: "1.0.0"
 author: NimYA
 repo: https://github.com/PolysaCHride/astrbot_plugin_arknights_recruit
