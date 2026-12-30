@@ -52,7 +52,7 @@ def _strip_command(message_str: str) -> str:
 
 @register(
     PLUGIN_NAME,
-    "PolysaCHride",
+    "NimYA",
     "明日方舟公开招募词条组合计算",
     "1.0.0",
     "https://github.com/PolysaCHride/astrbot_plugin_arknights_recruit",
