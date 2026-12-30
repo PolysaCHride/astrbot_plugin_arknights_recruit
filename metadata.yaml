@@ -7,9 +7,4 @@ repo: https://github.com/PolysaCHride/astrbot_plugin_arknights_recruit
 tags: [明日方舟, 公招, 游戏, 工具]
 support_platforms:
   - aiocqhttp
-  - qq_official
-  - telegram
-  - discord
-  - lark
-  - wecom
 astrbot_version: ">=4.0,<5"
